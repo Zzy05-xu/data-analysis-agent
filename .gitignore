@@ -1,0 +1,21 @@
+# 环境变量（含 API Key，绝对不要提交）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 输出和缓存（本地运行产物）
+outputs/
+cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
